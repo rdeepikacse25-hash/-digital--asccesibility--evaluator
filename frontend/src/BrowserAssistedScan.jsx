@@ -1,6 +1,6 @@
 import React, { useState, useRef } from "react";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const API_URL = "https://digital-accessibility-backend.onrender.com";
 
 function getIssueName(issue) {
   return issue.id || issue.rule_id || issue.rule || "Accessibility issue";

@@ -3,8 +3,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import ModernDashboard from "./ModernDashboard";
 import BrowserAssistedScan from "./BrowserAssistedScan";
 import LiveIssuePreview from "./LiveIssuePreview";
-
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://digital-accessibility-backend.onrender.com";
+console.log("Backend API URL:", API_URL);
 
 const SEVERITIES = ["critical", "serious", "moderate", "minor"];
 
