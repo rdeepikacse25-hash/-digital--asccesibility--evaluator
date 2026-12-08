@@ -59,6 +59,7 @@ app.add_middleware(
         "http://localhost:4173",
         "http://127.0.0.1:4173",
         "https://digital-asccesibility-evaluator-nnv2nps71-coderock1.vercel.app",
+         "https://digital-asccesibility-evaluator-h3i6qnqgt-coderock1.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
