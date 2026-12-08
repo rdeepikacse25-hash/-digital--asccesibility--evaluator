@@ -61,6 +61,7 @@ app.add_middleware(
         "https://digital-asccesibility-evaluator-nnv2nps71-coderock1.vercel.app",
          "https://digital-asccesibility-evaluator-h3i6qnqgt-coderock1.vercel.app"
     ],
+        allow_origin_regex=r"https://digital-asccesibility-evaluator-[a-z0-9-]+-coderock1\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
