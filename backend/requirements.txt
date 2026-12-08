@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+beautifulsoup4
+requests
+playwright
+axe-playwright-python
+reportlab
+pydantic
+truststore
+certifi
